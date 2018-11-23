@@ -1,12 +1,12 @@
 (program 1.0.0
   [
     (lam
-      addInteger_69
+      addInteger_74
       (fun [(con integer) (con 8)] (fun [(con integer) (con 8)] [(con integer) (con 8)]))
       (lam
-        ds_70
+        ds_75
         [(con integer) (con 8)]
-        (lam ds_71 [(con integer) (con 8)] [ [ addInteger_69 ds_70 ] ds_71 ])
+        (lam ds_76 [(con integer) (con 8)] [ [ addInteger_74 ds_75 ] ds_76 ])
       )
     )
     { (builtin addInteger) (con 8) }
