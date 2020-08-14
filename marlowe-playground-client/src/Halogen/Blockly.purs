@@ -56,11 +56,8 @@ data BlocklyAction
 data BlocklyMessage
   = CurrentCode String
 
-type Slots
-  = ()
-
 type DSL m a
-  = HalogenM BlocklyState BlocklyAction Slots BlocklyMessage m a
+  = HalogenM BlocklyState BlocklyAction () BlocklyMessage m a
 
 blockly :: forall m. MonadEffect m => String -> Array BlockDefinition -> Component HTML BlocklyQuery Unit BlocklyMessage m
 blockly rootBlockName blockDefinitions =
@@ -83,11 +80,9 @@ handleQuery (Resize next) = do
   case mState of
     Just state ->
       pure
-        $ ST.run
-            ( do
-                workspaceRef <- STRef.new state.workspace
-                Blockly.resize state.blockly workspaceRef
-            )
+        $ ST.run do
+            workspaceRef <- STRef.new state.workspace
+            Blockly.resize state.blockly workspaceRef
     Nothing -> pure unit
   pure $ Just next
 
@@ -122,7 +117,8 @@ handleAction (Inject rootBlockName blockDefinitions) = do
         )
 
     generator = buildGenerator blocklyState
-  modify_ _ { blocklyState = Just blocklyState, generator = Just generator }
+  assign _blocklyState (Just blocklyState)
+  assign _generator (Just generator)
 
 handleAction (SetData _) = pure unit
 
