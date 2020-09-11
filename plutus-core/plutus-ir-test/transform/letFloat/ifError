@@ -1,5 +1,5 @@
 [ (lam b (all a (type) (fun (fun (con integer) a) (fun (fun (con integer) a) a)))
-    [ b
+    [ {b (con integer)}
 	  (lam z (con integer)
         (let
           (nonrec)
