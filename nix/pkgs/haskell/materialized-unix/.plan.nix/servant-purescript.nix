@@ -24,7 +24,7 @@
       isLocal = true;
       detailLevel = "FullDetails";
       licenseFiles = [ "LICENSE" ];
-      dataDir = "";
+      dataDir = ".";
       dataFiles = [];
       extraSrcFiles = [ "Readme.md" ];
       extraTmpFiles = [];
@@ -81,4 +81,4 @@
           };
         };
       };
-    } // rec { src = (pkgs.lib).mkDefault .././.source-repository-packages/1; }
+    } // rec { src = (pkgs.lib).mkDefault .././.source-repository-packages/2; }
