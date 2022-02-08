@@ -5,7 +5,6 @@ import Prologue
 import AppM (passphrase) as AppM
 import Capability.Marlowe (class ManageMarlowe, restoreWallet)
 import Component.ContractSetup.Types (_nickname)
-import Component.Form (renderTextInput)
 import Control.Monad.Trans.Class (lift)
 import Css as Css
 import Data.AddressBook (AddressBook)
@@ -13,7 +12,6 @@ import Data.Lens (is, set, (^?))
 import Data.Lens.Record (prop)
 import Data.Maybe (fromMaybe)
 import Data.MnemonicPhrase (MnemonicPhrase)
-import Data.MnemonicPhrase as MP
 import Data.Variant (default, on) as Variant
 import Data.Wallet (WalletDetails)
 import Data.WalletNickname (WalletNickname)
@@ -30,7 +28,7 @@ import Halogen.Store.Connect (Connected, connect)
 import Halogen.Store.Monad (class MonadStore)
 import Halogen.Store.Select (selectEq)
 import Network.RemoteData (RemoteData(..), _Failure, _Loading)
-import Page.Welcome.Forms.Render (mkNicknameInput, renderForm)
+import Page.Welcome.Forms.Render (mkMnemonicInput, mkNicknameInput, renderForm)
 import Page.Welcome.RestoreWallet.Types
   ( Component
   , Input
@@ -153,13 +151,7 @@ render
   => MonadStore Store.Action Store.Store m
   => State
   -> ComponentHTML m
-render state = do
-  let
-    { addressBook
-    , result
-    , fields
-    , walletDetails
-    } = state
+render { addressBook, result, fields, walletDetails } = do
   let serverError = fromMaybe "" $ walletDetails ^? _Failure
   let inProgress = is _Loading walletDetails
   renderForm
@@ -215,17 +207,9 @@ nicknameInput addressBook fieldState =
 mnemonicInput
   :: forall m. MonadEffect m => FieldState MnemonicPhrase -> ComponentHTML m
 mnemonicInput fieldState =
-  HH.slot _mnemonic unit Input.component input OnMnemonicMsg
-  where
-  id = "restore-wallet-mnemonic"
-  label = "Mnemonic phrase"
-  input =
-    { fieldState
-    , format: MP.toString
-    , validate: MP.fromString
-    , render: \{ error, value } ->
-        renderTextInput id label error (Input.setInputProps value []) case _ of
-          MP.Empty -> "Required."
-          MP.WrongWordCount -> "24 words required."
-          MP.ContainsInvalidWords -> "Mnemonic phrase contains invalid words."
-    }
+  HH.slot
+    _mnemonic
+    unit
+    Input.component
+    (mkMnemonicInput fieldState)
+    OnMnemonicMsg
