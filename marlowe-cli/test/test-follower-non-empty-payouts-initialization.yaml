@@ -1,4 +1,4 @@
-ptTestName: Check whether payouts are correctly initialized by the follower up
+ptTestName: Follower should initialize payouts list when they are already present on the chain
 
 ptPabOperations:
   - tag: CreateWallet
@@ -101,12 +101,6 @@ ptPabOperations:
 
   - tag: Comment
     poComment: "We should see a payout in the reported state."
-
-  - tag: AwaitFollow
-    poInstance: Follower
-    poResponsePattern:
-      parts:
-        chUnspentPayouts: []
 
   - tag: AwaitFollow
     poInstance: Follower
