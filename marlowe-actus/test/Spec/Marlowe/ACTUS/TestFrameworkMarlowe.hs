@@ -17,6 +17,16 @@ module Spec.Marlowe.ACTUS.TestFrameworkMarlowe
   )
 where
 
+import Actus.Domain.BusinessEvents
+import Actus.Domain.ContractTerms hiding (Assertion)
+import Actus.Domain.Ops
+import Actus.Domain.Schedule
+import Actus.Generator (constant, toMarlowe)
+import Actus.Generator.Analysis
+import Actus.Haskell
+import Actus.Model.ContractSchedule as S (maturity, schedule)
+import Actus.Model.StateTransition (CtxSTF (..))
+import Actus.Utility.DateShift (applyBDCWithCfg)
 import Control.Monad.Reader (Reader, ask, runReader)
 import Data.Char (toUpper)
 import Data.List as L (find)
@@ -24,16 +34,7 @@ import Data.Map as Map (lookup)
 import Data.Maybe (fromMaybe)
 import GHC.Records (getField)
 import Language.Marlowe
-import Language.Marlowe.ACTUS.Domain.BusinessEvents
-import Language.Marlowe.ACTUS.Domain.ContractTerms hiding (Assertion)
-import Language.Marlowe.ACTUS.Domain.Ops
-import Language.Marlowe.ACTUS.Domain.Schedule
-import Language.Marlowe.ACTUS.Generator.Analysis
-import Language.Marlowe.ACTUS.Generator.MarloweCompat (constnt, toMarlowe)
-import Language.Marlowe.ACTUS.Model.ContractSchedule as S (maturity, schedule)
-import Language.Marlowe.ACTUS.Model.StateTransition (CtxSTF (..))
-import Language.Marlowe.ACTUS.Utility.DateShift (applyBDCWithCfg)
-import Spec.Marlowe.ACTUS.TestFramework hiding (run, tests)
+import Spec.Actus.TestFramework hiding (run, tests)
 import Test.Tasty
 import Test.Tasty.HUnit (Assertion, assertBool, assertFailure, testCase)
 
@@ -71,7 +72,7 @@ tests n t =
                           let d = applyBDCWithCfg (scheduleConfig terms) timestamp in calculationDay d == date
                       )
                       values
-                  return $ constnt value
+                  return $ constant value
              in case ev of
                   RR -> rf {o_rf_RRMO = v}
                   SC -> rf {o_rf_SCMO = v}
@@ -109,7 +110,7 @@ assertTestResult CashFlowPoly {..} TestResult {eventDate, eventType, payoff} = d
         env
         state
         (ValueLE val (Constant marloweFixedPoint))
-    val = _abs $ SubValue amount (constnt payoff)
+    val = _abs $ SubValue amount (constant payoff)
 
 run :: TestCase -> Reader (CtxSTF (Value Observation)) [CashFlowPoly (Value Observation)]
 run TestCase {..} = do
