@@ -374,46 +374,38 @@ cardano-cli query utxo --testnet-magic "$MAGIC" --address "$PARTY_ADDRESS" | sed
 
 echo "## Clean Up"
 
-TX_CLEANUP_ADA_1=$(
-marlowe-cli util select --testnet-magic "$MAGIC" \
-                        --socket-path "$CARDANO_NODE_SOCKET_PATH" \
-                        --all \
-                        "$BYSTANDER_ADDRESS" \
-| grep "${TX_1}" | sed -e 's/^TxIn "\(.*\)" (TxIx \(.*\))$/\1#\2/' \
-)
+cleanup() {
+  SRC_SKEY="$1"
+  SRC_ADDR="$2"
+  DEST_ADDR="$3"
 
-TX_CLEANUP_ADA_4=$(
-marlowe-cli util select --testnet-magic "$MAGIC" \
-                        --socket-path "$CARDANO_NODE_SOCKET_PATH" \
-                        --all \
-                        "$BYSTANDER_ADDRESS" \
-| grep "${TX_4}" | sed -e 's/^TxIn "\(.*\)" (TxIx \(.*\))$/\1#\2/' \
-)
+  # Combine all ADA together in the source address
+  marlowe-cli util clean \
+    --testnet-magic "$MAGIC" \
+    --socket-path "$CARDANO_NODE_SOCKET_PATH" \
+    --required-signer "$SRC_SKEY" \
+    --change-address "$SRC_ADDR" \
+    --out-file /dev/null \
+    --submit 600
 
-marlowe-cli transaction simple --testnet-magic "$MAGIC"                    \
-                               --socket-path "$CARDANO_NODE_SOCKET_PATH"   \
-                               --tx-in "$TX_CLEANUP_ADA_1"                 \
-                               --tx-in "$TX_CLEANUP_ADA_4"                 \
-                               --required-signer "$BYSTANDER_PAYMENT_SKEY" \
-                               --change-address "$FAUCET_ADDRESS"          \
-                               --out-file /dev/null                        \
-                               --submit 600
+  # Get the TxHash#TxIx of these combined funds in a variable we can use as a
+  # --tx-in argument
+  TX_CLEANUP=$(
+  marlowe-cli util select \
+    --all "$SRC_ADDR" \
+  | sed -e 's/^TxIn "\(.*\)" (TxIx \(.*\))$/\1#\2/' \
+  )
 
-# shellcheck disable=SC2207
-# "shellcheck" wants us to use read -a or mapfile for this but array notation with =( ) is fine IMO!
-TX_CLEANUP_ADA_ARR=($(
-marlowe-cli util select --testnet-magic "$MAGIC" \
-                        --socket-path "$CARDANO_NODE_SOCKET_PATH" \
-                        --all \
-                        "$PARTY_ADDRESS" \
-| grep "${TX_4}" | sed -e 's/^TxIn "\(.*\)" (TxIx \(.*\))$/\1#\2/' \
-))
+  # Send the funds back to the dest address
+  marlowe-cli transaction simple \
+    --testnet-magic "$MAGIC" \
+    --socket-path "$CARDANO_NODE_SOCKET_PATH" \
+    --tx-in "$TX_CLEANUP" \
+    --required-signer "$SRC_SKEY" \
+    --change-address "$DEST_ADDR" \
+    --out-file /dev/null \
+    --submit 600
+}
 
-marlowe-cli transaction simple --testnet-magic "$MAGIC"                  \
-                               --socket-path "$CARDANO_NODE_SOCKET_PATH" \
-                               --tx-in "${TX_CLEANUP_ADA_ARR[0]}"        \
-                               --tx-in "${TX_CLEANUP_ADA_ARR[1]}"        \
-                               --required-signer "$PARTY_PAYMENT_SKEY"   \
-                               --change-address "$FAUCET_ADDRESS"        \
-                               --out-file /dev/null                      \
-                               --submit 600
+cleanup "$BYSTANDER_PAYMENT_SKEY" "$BYSTANDER_ADDRESS" "$FAUCET_ADDRESS"
+cleanup "$PARTY_PAYMENT_SKEY" "$PARTY_ADDRESS" "$FAUCET_ADDRESS"
