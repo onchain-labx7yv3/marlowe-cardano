@@ -7,8 +7,7 @@ chainseekd : a chain seek server for the Marlowe Runtime.
 
 Usage: chainseekd [--version] (-s|--socket-path SOCKET_FILE) 
                   [-m|--testnet-magic INTEGER] (-d|--database-uri DATABASE_URI)
-                  --genesis-config-file-hash CONFIG_HASH
-                  --genesis-config-file CONFIG_FILE [-h|--host HOST_NAME] 
+                  [-h|--host HOST_NAME] 
                   [--port-number PORT_NUMBER] [--query-port-number PORT_NUMBER] 
                   [--job-port-number PORT_NUMBER] [--block-cost COST_UNITS] 
                   [--tx-cost COST_UNITS] [--max-cost COST_UNITS]
@@ -27,10 +26,6 @@ Available options:
   -d,--database-uri DATABASE_URI
                            URI of the database where the chain information is
                            saved.
-  --genesis-config-file-hash CONFIG_HASH
-                           Hash of the Byron Genesis Config JSON file.
-  --genesis-config-file CONFIG_FILE
-                           Path to the Byron Genesis Config JSON File.
   -h,--host HOST_NAME      The hostname to serve the chain seek protocol on.
                            (default: "127.0.0.1")
   --port-number PORT_NUMBER
