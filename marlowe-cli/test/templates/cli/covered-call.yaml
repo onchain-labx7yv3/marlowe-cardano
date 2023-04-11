@@ -1,4 +1,4 @@
-testName: Covered Call Contract Test
+testName: Covered Call Contract using CLI
 
 operations:
   - tag: CreateWallet
