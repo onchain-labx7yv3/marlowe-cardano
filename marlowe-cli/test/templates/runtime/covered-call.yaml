@@ -1,4 +1,4 @@
-testName: Covered Call Contract Test
+testName: Covered Call Contract Test Using The Runtime
 
 operations:
   - CreateWallet:
