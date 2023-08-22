@@ -74,6 +74,30 @@ Show: MsgRequest (ReqLeaf (ReqWithdrawals (WithdrawalFilter {roleCurrencies = fr
 Binary: 01000600000000000000010000000000000000000000000000000001000000000000000100
 Show: MsgRequest (ReqLeaf (ReqWithdrawals (WithdrawalFilter {roleCurrencies = fromList ["61"]}) (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending})))
 Binary: 0100060000000000000001000000000000000161000000000000000001000000000000000100
+Show: MsgRequest (ReqLeaf (ReqPayouts (PayoutFilter {unclaimed = False, contractIds = fromList [], roleTokens = fromList []}) (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending})))
+Binary: 0100080000000000000000000000000000000000000000000000000001000000000000000100
+Show: MsgRequest (ReqLeaf (ReqPayouts (PayoutFilter {unclaimed = False, contractIds = fromList [], roleTokens = fromList []}) (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Descending})))
+Binary: 0100080000000000000000000000000000000000000000000000000001000000000000000101
+Show: MsgRequest (ReqLeaf (ReqPayouts (PayoutFilter {unclaimed = False, contractIds = fromList [], roleTokens = fromList []}) (Range {rangeStart = Just (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}), rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending})))
+Binary: 010008000000000000000000000000000000000001000000000000000000010000000000000001000000000000000100
+Show: MsgRequest (ReqLeaf (ReqPayouts (PayoutFilter {unclaimed = False, contractIds = fromList [], roleTokens = fromList []}) (Range {rangeStart = Just (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}), rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending})))
+Binary: 01000800000000000000000000000000000000000100000000000000016100010000000000000001000000000000000100
+Show: MsgRequest (ReqLeaf (ReqPayouts (PayoutFilter {unclaimed = False, contractIds = fromList [], roleTokens = fromList [AssetId {policyId = "", tokenName = ""}]}) (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending})))
+Binary: 010008000000000000000000000000000000000100000000000000000000000000000000000000000000000001000000000000000100
+Show: MsgRequest (ReqLeaf (ReqPayouts (PayoutFilter {unclaimed = False, contractIds = fromList [], roleTokens = fromList [AssetId {policyId = "", tokenName = "a"}]}) (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending})))
+Binary: 01000800000000000000000000000000000000010000000000000000000000000000000161000000000000000001000000000000000100
+Show: MsgRequest (ReqLeaf (ReqPayouts (PayoutFilter {unclaimed = False, contractIds = fromList [], roleTokens = fromList [AssetId {policyId = "61", tokenName = ""}]}) (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending})))
+Binary: 01000800000000000000000000000000000000010000000000000001610000000000000000000000000000000001000000000000000100
+Show: MsgRequest (ReqLeaf (ReqPayouts (PayoutFilter {unclaimed = False, contractIds = fromList [ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}], roleTokens = fromList []}) (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending})))
+Binary: 010008000000000000000001000000000000000000010000000000000000000000000000000001000000000000000100
+Show: MsgRequest (ReqLeaf (ReqPayouts (PayoutFilter {unclaimed = False, contractIds = fromList [ContractId {unContractId = TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}}], roleTokens = fromList []}) (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending})))
+Binary: 01000800000000000000000100000000000000016100010000000000000000000000000000000001000000000000000100
+Show: MsgRequest (ReqLeaf (ReqPayouts (PayoutFilter {unclaimed = True, contractIds = fromList [], roleTokens = fromList []}) (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending})))
+Binary: 0100080100000000000000000000000000000000000000000000000001000000000000000100
+Show: MsgRequest (ReqLeaf (ReqPayout (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}})))
+Binary: 01000900000000000000000001
+Show: MsgRequest (ReqLeaf (ReqPayout (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}})))
+Binary: 0100090000000000000001610001
 Show: MsgRequest (ReqLeaf ReqStatus)
 Binary: 010007
 Show: MsgRespond (Nothing, Nothing)
@@ -5184,6 +5208,52 @@ Show: MsgRespond (Just (Page {items = [Withdrawal {block = BlockHeader {slotNo =
 Binary: 010000000000000001000000000000000100000000000000000000000000000001000000000000000100000000000000016100010000000000000000000100000000000000000001000000000000000000000000000000000000000000000000000000000000000001
 Show: MsgRespond (Just (Page {items = [Withdrawal {block = BlockHeader {slotNo = SlotNo {unSlotNo = 1}, headerHash = "61", blockNo = BlockNo {unBlockNo = 1}}, withdrawnPayouts = fromList [], withdrawalTx = ""}], nextRange = Nothing, totalCount = 1}))
 Binary: 0100000000000000010000000000000001000000000000000161000000000000000100000000000000000000000000000000000000000000000001
+Show: MsgRespond Nothing
+Binary: 00
+Show: MsgRespond (Just (Page {items = [], nextRange = Nothing, totalCount = 1}))
+Binary: 010000000000000000000000000000000001
+Show: MsgRespond (Just (Page {items = [], nextRange = Just (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending}), totalCount = 1}))
+Binary: 010000000000000000010000000000000000010000000000000001000000000000000001
+Show: MsgRespond (Just (Page {items = [], nextRange = Just (Range {rangeStart = Nothing, rangeOffset = 1, rangeLimit = 1, rangeDirection = Descending}), totalCount = 1}))
+Binary: 010000000000000000010000000000000000010000000000000001010000000000000001
+Show: MsgRespond (Just (Page {items = [], nextRange = Just (Range {rangeStart = Just (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}), rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending}), totalCount = 1}))
+Binary: 01000000000000000001010000000000000000000100000000000000010000000000000001000000000000000001
+Show: MsgRespond (Just (Page {items = [], nextRange = Just (Range {rangeStart = Just (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}), rangeOffset = 1, rangeLimit = 1, rangeDirection = Ascending}), totalCount = 1}))
+Binary: 0100000000000000000101000000000000000161000100000000000000010000000000000001000000000000000001
+Show: MsgRespond (Just (Page {items = [PayoutRef {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payout = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, rolesCurrency = "", role = ""}], nextRange = Nothing, totalCount = 1}))
+Binary: 010000000000000001000000000000000000010000000000000000000100000000000000000000000000000000000000000000000001
+Show: MsgRespond (Just (Page {items = [PayoutRef {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payout = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, rolesCurrency = "", role = "a"}], nextRange = Nothing, totalCount = 1}))
+Binary: 01000000000000000100000000000000000001000000000000000000010000000000000000000000000000000161000000000000000001
+Show: MsgRespond (Just (Page {items = [PayoutRef {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payout = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, rolesCurrency = "61", role = ""}], nextRange = Nothing, totalCount = 1}))
+Binary: 01000000000000000100000000000000000001000000000000000000010000000000000001610000000000000000000000000000000001
+Show: MsgRespond (Just (Page {items = [PayoutRef {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payout = TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}, rolesCurrency = "", role = ""}], nextRange = Nothing, totalCount = 1}))
+Binary: 01000000000000000100000000000000000001000000000000000161000100000000000000000000000000000000000000000000000001
+Show: MsgRespond (Just (Page {items = [PayoutRef {contractId = ContractId {unContractId = TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}}, payout = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, rolesCurrency = "", role = ""}], nextRange = Nothing, totalCount = 1}))
+Binary: 01000000000000000100000000000000016100010000000000000000000100000000000000000000000000000000000000000000000001
+Show: MsgRespond Nothing
+Binary: 00
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}}, withdrawalId = Nothing})))
+Binary: 010000000100000000000000000001000000000000000000010000000000000000000000000000000100000000000000000000000000000000000000000000000000
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}}, withdrawalId = Just ""})))
+Binary: 0100000001000000000000000000010000000000000000000100000000000000000000000000000001000000000000000000000000000000000000000000000000010000000000000000
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}}, withdrawalId = Just "61"})))
+Binary: 010000000100000000000000000001000000000000000000010000000000000000000000000000000100000000000000000000000000000000000000000000000001000000000000000161
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = "a"}}, withdrawalId = Nothing})))
+Binary: 01000000010000000000000000000100000000000000000001000000000000000000000000000000010000000000000000000000000000000000000000000000016100
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "61", tokenName = ""}}, withdrawalId = Nothing})))
+Binary: 01000000010000000000000000000100000000000000000001000000000000000000000000000000010000000000000000000000000000000161000000000000000000
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList [(AssetId {policyId = "", tokenName = ""},Quantity {unQuantity = 1})]}}, datum = AssetId {policyId = "", tokenName = ""}}, withdrawalId = Nothing})))
+Binary: 010000000100000000000000000001000000000000000000010000000000000000000000000000000100000000000000010000000000000000000000000000000000000000000000010000000000000000000000000000000000
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList [(AssetId {policyId = "", tokenName = "a"},Quantity {unQuantity = 1})]}}, datum = AssetId {policyId = "", tokenName = ""}}, withdrawalId = Nothing})))
+Binary: 01000000010000000000000000000100000000000000000001000000000000000000000000000000010000000000000001000000000000000000000000000000016100000000000000010000000000000000000000000000000000
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList [(AssetId {policyId = "61", tokenName = ""},Quantity {unQuantity = 1})]}}, datum = AssetId {policyId = "", tokenName = ""}}, withdrawalId = Nothing})))
+Binary: 01000000010000000000000000000100000000000000000001000000000000000000000000000000010000000000000001000000000000000161000000000000000000000000000000010000000000000000000000000000000000
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "61", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}}, withdrawalId = Nothing})))
+Binary: 01000000010000000000000000000100000000000000000001000000000000000161000000000000000100000000000000000000000000000000000000000000000000
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}}, withdrawalId = Nothing})))
+Binary: 01000000010000000000000000000100000000000000016100010000000000000000000000000000000100000000000000000000000000000000000000000000000000
+Show: MsgRespond (Just (SomePayoutState MarloweV1 (PayoutState {contractId = ContractId {unContractId = TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}}, payoutId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}, payout = Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}}, withdrawalId = Nothing})))
+Binary: 01000000010000000000000001610001000000000000000000010000000000000000000000000000000100000000000000000000000000000000000000000000000000
 Show: MsgRespond (RuntimeStatus {nodeTip = Genesis, nodeTipUTC = 2000-01-01 00:00:01 UTC, runtimeChainTip = Genesis, runtimeChainTipUTC = 2000-01-01 00:00:01 UTC, runtimeTip = Genesis, runtimeTipUTC = 2000-01-01 00:00:01 UTC, networkId = Mainnet, runtimeVersion = Version {versionBranch = [], versionTags = []}})
 Binary: 0000000007d00000000000000001010100000000000000050010a5d4e80000000007d00000000000000001010100000000000000050010a5d4e80000000007d00000000000000001010100000000000000050010a5d4e80000000000000000000000000000000000
 Show: MsgRespond (RuntimeStatus {nodeTip = Genesis, nodeTipUTC = 2000-01-01 00:00:01 UTC, runtimeChainTip = Genesis, runtimeChainTipUTC = 2000-01-01 00:00:01 UTC, runtimeTip = Genesis, runtimeTipUTC = 2000-01-01 00:00:01 UTC, networkId = Mainnet, runtimeVersion = Version {versionBranch = [], versionTags = [""]}})
