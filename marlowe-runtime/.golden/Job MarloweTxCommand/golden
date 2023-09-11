@@ -1688,22 +1688,22 @@ Show: MsgExec (ApplyInputs MarloweV1 (WalletAddresses {changeAddress = "", extra
 Binary: 0102000000010000000000000000000000000000000100000000000000016100000000000000000000000000000000000100000000000000000000020000000000000000
 Show: MsgExec (ApplyInputs MarloweV1 (WalletAddresses {changeAddress = "61", extraAddresses = fromList [], collateralUtxos = fromList []}) (ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}) (MarloweTransactionMetadata {marloweMetadata = Nothing, transactionMetadata = TransactionMetadata {unTransactionMetadata = fromList []}}) Nothing Nothing [])
 Binary: 010200000001000000000000000161000000000000000000000000000000000000000000000000000100000000000000000000020000000000000000
-Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [], collateralUtxos = fromList []}) (ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}) "")
-Binary: 010300000001000000000000000000000000000000000000000000000000000000000000000000010000000000000000
-Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [], collateralUtxos = fromList []}) (ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}) "a")
-Binary: 01030000000100000000000000000000000000000000000000000000000000000000000000000001000000000000000161
-Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [], collateralUtxos = fromList []}) (ContractId {unContractId = TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}}) "")
-Binary: 01030000000100000000000000000000000000000000000000000000000000000000000000016100010000000000000000
-Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [], collateralUtxos = fromList [TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}]}) (ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}) "")
-Binary: 01030000000100000000000000000000000000000000000000000000000100000000000000000001000000000000000000010000000000000000
-Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [], collateralUtxos = fromList [TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}]}) (ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}) "")
-Binary: 0103000000010000000000000000000000000000000000000000000000010000000000000001610001000000000000000000010000000000000000
-Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [""], collateralUtxos = fromList []}) (ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}) "")
-Binary: 0103000000010000000000000000000000000000000100000000000000000000000000000000000000000000000000010000000000000000
-Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList ["61"], collateralUtxos = fromList []}) (ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}) "")
-Binary: 010300000001000000000000000000000000000000010000000000000001610000000000000000000000000000000000010000000000000000
-Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "61", extraAddresses = fromList [], collateralUtxos = fromList []}) (ContractId {unContractId = TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}}) "")
-Binary: 01030000000100000000000000016100000000000000000000000000000000000000000000000000010000000000000000
+Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [], collateralUtxos = fromList []}) (fromList []))
+Binary: 0103000000010000000000000000000000000000000000000000000000000000000000000000
+Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [], collateralUtxos = fromList []}) (fromList [TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}]))
+Binary: 010300000001000000000000000000000000000000000000000000000000000000000000000100000000000000000001
+Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [], collateralUtxos = fromList []}) (fromList [TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}]))
+Binary: 01030000000100000000000000000000000000000000000000000000000000000000000000010000000000000001610001
+Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [], collateralUtxos = fromList [TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}]}) (fromList []))
+Binary: 010300000001000000000000000000000000000000000000000000000001000000000000000000010000000000000000
+Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [], collateralUtxos = fromList [TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}]}) (fromList []))
+Binary: 01030000000100000000000000000000000000000000000000000000000100000000000000016100010000000000000000
+Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList [""], collateralUtxos = fromList []}) (fromList []))
+Binary: 01030000000100000000000000000000000000000001000000000000000000000000000000000000000000000000
+Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "", extraAddresses = fromList ["61"], collateralUtxos = fromList []}) (fromList []))
+Binary: 0103000000010000000000000000000000000000000100000000000000016100000000000000000000000000000000
+Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "61", extraAddresses = fromList [], collateralUtxos = fromList []}) (fromList []))
+Binary: 010300000001000000000000000161000000000000000000000000000000000000000000000000
 Show: MsgExec (Submit ReferenceTxInsScriptsInlineDatumsInBabbageEra (ShelleyTx ShelleyBasedEraBabbage (ValidatedTx {body = TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}, wits = TxWitnessRaw {_txwitsVKey = fromList [], _txwitsBoot = fromList [], _txscripts = fromList [], _txdats = TxDatsRaw (fromList []), _txrdmrs = RedeemersRaw (fromList [])}, isValid = IsValid True, auxiliaryData = SNothing})))
 Binary: 010400000000000000005284a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e0701010201a0f5f6
 Show: MsgAttach (JobIdSubmit "")
@@ -13086,24 +13086,62 @@ Show: MsgFail (CreateConstraintError ToCardanoError)
 Binary: 0301000000010102
 Show: MsgFail (CreateConstraintError MissingMarloweInput)
 Binary: 0301000000010103
-Show: MsgFail (CreateConstraintError (PayoutInputNotFound (AssetId {policyId = "", tokenName = ""})))
-Binary: 030100000001010400000000000000000000000000000000
-Show: MsgFail (CreateConstraintError (PayoutInputNotFound (AssetId {policyId = "", tokenName = "a"})))
-Binary: 03010000000101040000000000000000000000000000000161
-Show: MsgFail (CreateConstraintError (PayoutInputNotFound (AssetId {policyId = "61", tokenName = ""})))
-Binary: 03010000000101040000000000000001610000000000000000
+Show: MsgFail (CreateConstraintError (PayoutNotFound (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}})))
+Binary: 030100000001010400000000000000000001
+Show: MsgFail (CreateConstraintError (PayoutNotFound (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}})))
+Binary: 03010000000101040000000000000001610001
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 03010000000101050000000000000000000100
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 []))))
+Binary: 030100000001010500000000000000000001010000000000010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 [Constr 1 []]))))
+Binary: 0301000000010105000000000000000000010100000000000100000000000000010000000000010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map []))))
+Binary: 03010000000101050000000000000000000101010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map [(Constr 1 [],Constr 1 [])]))))
+Binary: 0301000000010105000000000000000000010101000000000000000100000000000100000000000000000000000000010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List []))))
+Binary: 03010000000101050000000000000000000101020000000000000000
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List [Constr 1 []]))))
+Binary: 030100000001010500000000000000000001010200000000000000010000000000010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (I 1))))
+Binary: 03010000000101050000000000000000000101030000000001
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
+Binary: 03010000000101050000000000000000000101040000000000000000
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
+Binary: 0301000000010105000000000000000000010104000000000000000161
+Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 0301000000010105000000000000000161000100
+Show: MsgFail (CreateConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) ""))
+Binary: 0301000000010106000000000000000000010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) "61"))
+Binary: 030100000001010600000000000000000001000000000000000161
+Show: MsgFail (CreateConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) ""))
+Binary: 030100000001010600000000000000016100010000000000000000
 Show: MsgFail (CreateConstraintError (CalculateMinUtxoFailed ""))
-Binary: 03010000000101050000000000000000
-Show: MsgFail (CreateConstraintError (CalculateMinUtxoFailed "a"))
-Binary: 0301000000010105000000000000000161
-Show: MsgFail (CreateConstraintError (CoinSelectionFailed ""))
-Binary: 03010000000101060000000000000000
-Show: MsgFail (CreateConstraintError (CoinSelectionFailed "a"))
-Binary: 0301000000010106000000000000000161
-Show: MsgFail (CreateConstraintError (BalancingError ""))
 Binary: 03010000000101070000000000000000
-Show: MsgFail (CreateConstraintError (BalancingError "a"))
+Show: MsgFail (CreateConstraintError (CalculateMinUtxoFailed "a"))
 Binary: 0301000000010107000000000000000161
+Show: MsgFail (CreateConstraintError (CoinSelectionFailed ""))
+Binary: 03010000000101080000000000000000
+Show: MsgFail (CreateConstraintError (CoinSelectionFailed "a"))
+Binary: 0301000000010108000000000000000161
+Show: MsgFail (CreateConstraintError (BalancingError ""))
+Binary: 03010000000101090000000000000000
+Show: MsgFail (CreateConstraintError (BalancingError "a"))
+Binary: 0301000000010109000000000000000161
+Show: MsgFail (CreateConstraintError MarloweInputInWithdraw)
+Binary: 030100000001010a
+Show: MsgFail (CreateConstraintError MarloweOutputInWithdraw)
+Binary: 030100000001010b
+Show: MsgFail (CreateConstraintError PayoutOutputInWithdraw)
+Binary: 030100000001010c
+Show: MsgFail (CreateConstraintError PayoutInputInCreateOrApply)
+Binary: 030100000001010d
+Show: MsgFail (CreateConstraintError (UnknownPayoutScript ""))
+Binary: 030100000001010e0000000000000000
+Show: MsgFail (CreateConstraintError (UnknownPayoutScript "61"))
+Binary: 030100000001010e000000000000000161
 Show: MsgFail (CreateLoadMarloweContextFailed LoadMarloweContextErrorNotFound)
 Binary: 0301000000010200
 Show: MsgFail (CreateLoadMarloweContextFailed (LoadMarloweContextErrorVersionMismatch (SomeMarloweVersion MarloweV1)))
@@ -15578,24 +15616,62 @@ Show: MsgFail (ApplyInputsConstraintError ToCardanoError)
 Binary: 0302000000010102
 Show: MsgFail (ApplyInputsConstraintError MissingMarloweInput)
 Binary: 0302000000010103
-Show: MsgFail (ApplyInputsConstraintError (PayoutInputNotFound (AssetId {policyId = "", tokenName = ""})))
-Binary: 030200000001010400000000000000000000000000000000
-Show: MsgFail (ApplyInputsConstraintError (PayoutInputNotFound (AssetId {policyId = "", tokenName = "a"})))
-Binary: 03020000000101040000000000000000000000000000000161
-Show: MsgFail (ApplyInputsConstraintError (PayoutInputNotFound (AssetId {policyId = "61", tokenName = ""})))
-Binary: 03020000000101040000000000000001610000000000000000
+Show: MsgFail (ApplyInputsConstraintError (PayoutNotFound (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}})))
+Binary: 030200000001010400000000000000000001
+Show: MsgFail (ApplyInputsConstraintError (PayoutNotFound (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}})))
+Binary: 03020000000101040000000000000001610001
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 03020000000101050000000000000000000100
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 []))))
+Binary: 030200000001010500000000000000000001010000000000010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 [Constr 1 []]))))
+Binary: 0302000000010105000000000000000000010100000000000100000000000000010000000000010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map []))))
+Binary: 03020000000101050000000000000000000101010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map [(Constr 1 [],Constr 1 [])]))))
+Binary: 0302000000010105000000000000000000010101000000000000000100000000000100000000000000000000000000010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List []))))
+Binary: 03020000000101050000000000000000000101020000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List [Constr 1 []]))))
+Binary: 030200000001010500000000000000000001010200000000000000010000000000010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (I 1))))
+Binary: 03020000000101050000000000000000000101030000000001
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
+Binary: 03020000000101050000000000000000000101040000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
+Binary: 0302000000010105000000000000000000010104000000000000000161
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 0302000000010105000000000000000161000100
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) ""))
+Binary: 0302000000010106000000000000000000010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) "61"))
+Binary: 030200000001010600000000000000000001000000000000000161
+Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) ""))
+Binary: 030200000001010600000000000000016100010000000000000000
 Show: MsgFail (ApplyInputsConstraintError (CalculateMinUtxoFailed ""))
-Binary: 03020000000101050000000000000000
-Show: MsgFail (ApplyInputsConstraintError (CalculateMinUtxoFailed "a"))
-Binary: 0302000000010105000000000000000161
-Show: MsgFail (ApplyInputsConstraintError (CoinSelectionFailed ""))
-Binary: 03020000000101060000000000000000
-Show: MsgFail (ApplyInputsConstraintError (CoinSelectionFailed "a"))
-Binary: 0302000000010106000000000000000161
-Show: MsgFail (ApplyInputsConstraintError (BalancingError ""))
 Binary: 03020000000101070000000000000000
-Show: MsgFail (ApplyInputsConstraintError (BalancingError "a"))
+Show: MsgFail (ApplyInputsConstraintError (CalculateMinUtxoFailed "a"))
 Binary: 0302000000010107000000000000000161
+Show: MsgFail (ApplyInputsConstraintError (CoinSelectionFailed ""))
+Binary: 03020000000101080000000000000000
+Show: MsgFail (ApplyInputsConstraintError (CoinSelectionFailed "a"))
+Binary: 0302000000010108000000000000000161
+Show: MsgFail (ApplyInputsConstraintError (BalancingError ""))
+Binary: 03020000000101090000000000000000
+Show: MsgFail (ApplyInputsConstraintError (BalancingError "a"))
+Binary: 0302000000010109000000000000000161
+Show: MsgFail (ApplyInputsConstraintError MarloweInputInWithdraw)
+Binary: 030200000001010a
+Show: MsgFail (ApplyInputsConstraintError MarloweOutputInWithdraw)
+Binary: 030200000001010b
+Show: MsgFail (ApplyInputsConstraintError PayoutOutputInWithdraw)
+Binary: 030200000001010c
+Show: MsgFail (ApplyInputsConstraintError PayoutInputInCreateOrApply)
+Binary: 030200000001010d
+Show: MsgFail (ApplyInputsConstraintError (UnknownPayoutScript ""))
+Binary: 030200000001010e0000000000000000
+Show: MsgFail (ApplyInputsConstraintError (UnknownPayoutScript "61"))
+Binary: 030200000001010e000000000000000161
 Show: MsgFail ScriptOutputNotFound
 Binary: 03020000000102
 Show: MsgFail (ApplyInputsLoadMarloweContextFailed LoadMarloweContextErrorNotFound)
@@ -15668,28 +15744,24 @@ Show: MsgFail TipAtGenesis
 Binary: 03020000000106
 Show: MsgFail (ValidityLowerBoundTooHigh (SlotNo {unSlotNo = 1}) (SlotNo {unSlotNo = 1}))
 Binary: 0302000000010700000000000000010000000000000001
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [], roleToken = AssetId {policyId = "", tokenName = ""}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 04030000000100000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [], roleToken = AssetId {policyId = "", tokenName = "a"}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 0403000000010000000000000000000000000000000000000000000000000161000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [], roleToken = AssetId {policyId = "61", tokenName = ""}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 0403000000010000000000000000000000000000000001610000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}})], roleToken = AssetId {policyId = "", tokenName = ""}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 040300000001000000000000000001000000000000000000010000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = "a"}})], roleToken = AssetId {policyId = "", tokenName = ""}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 04030000000100000000000000000100000000000000000001000000000000000000000000000000010000000000000000000000000000000000000000000000016100000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "61", tokenName = ""}})], roleToken = AssetId {policyId = "", tokenName = ""}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 04030000000100000000000000000100000000000000000001000000000000000000000000000000010000000000000000000000000000000161000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList [(AssetId {policyId = "", tokenName = ""},Quantity {unQuantity = 1})]}}, datum = AssetId {policyId = "", tokenName = ""}})], roleToken = AssetId {policyId = "", tokenName = ""}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 040300000001000000000000000001000000000000000000010000000000000000000000000000000100000000000000010000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList [(AssetId {policyId = "", tokenName = "a"},Quantity {unQuantity = 1})]}}, datum = AssetId {policyId = "", tokenName = ""}})], roleToken = AssetId {policyId = "", tokenName = ""}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 04030000000100000000000000000100000000000000000001000000000000000000000000000000010000000000000001000000000000000000000000000000016100000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList [(AssetId {policyId = "61", tokenName = ""},Quantity {unQuantity = 1})]}}, datum = AssetId {policyId = "", tokenName = ""}})], roleToken = AssetId {policyId = "", tokenName = ""}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 04030000000100000000000000000100000000000000000001000000000000000000000000000000010000000000000001000000000000000161000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "61", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}})], roleToken = AssetId {policyId = "", tokenName = ""}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 04030000000100000000000000000100000000000000000001000000000000000161000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
-Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}})], roleToken = AssetId {policyId = "", tokenName = ""}, txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
-Binary: 04030000000100000000000000000100000000000000016100010000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
+Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [], txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
+Binary: 040300000001000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
+Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}})], txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
+Binary: 0403000000010000000000000000010000000000000000000100000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
+Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = "a"}})], txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
+Binary: 040300000001000000000000000001000000000000000000010000000000000000000000000000000100000000000000000000000000000000000000000000000161000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
+Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "61", tokenName = ""}})], txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
+Binary: 040300000001000000000000000001000000000000000000010000000000000000000000000000000100000000000000000000000000000001610000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
+Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList [(AssetId {policyId = "", tokenName = ""},Quantity {unQuantity = 1})]}}, datum = AssetId {policyId = "", tokenName = ""}})], txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
+Binary: 0403000000010000000000000000010000000000000000000100000000000000000000000000000001000000000000000100000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
+Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList [(AssetId {policyId = "", tokenName = "a"},Quantity {unQuantity = 1})]}}, datum = AssetId {policyId = "", tokenName = ""}})], txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
+Binary: 040300000001000000000000000001000000000000000000010000000000000000000000000000000100000000000000010000000000000000000000000000000161000000000000000100000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
+Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList [(AssetId {policyId = "61", tokenName = ""},Quantity {unQuantity = 1})]}}, datum = AssetId {policyId = "", tokenName = ""}})], txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
+Binary: 040300000001000000000000000001000000000000000000010000000000000000000000000000000100000000000000010000000000000001610000000000000000000000000000000100000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
+Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}},Payout {address = "61", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}})], txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
+Binary: 040300000001000000000000000001000000000000000000010000000000000001610000000000000001000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
+Show: MsgSucceed (WithdrawTx ReferenceTxInsScriptsInlineDatumsInBabbageEra(WithdrawTxInEra {version = MarloweV1, inputs = fromList [(TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}},Payout {address = "", assets = Assets {ada = Lovelace {unLovelace = 1}, tokens = Tokens {unTokens = fromList []}}, datum = AssetId {policyId = "", tokenName = ""}})], txBody = ShelleyTxBody ShelleyBasedEraBabbage (TxBodyConstr TxBodyRaw {_spendInputs = fromList [TxIn (TxId {_unTxId = SafeHash "0000000000000000000000000000000000000000000000000000000000000000"}) (TxIx 0)], _collateralInputs = fromList [], _referenceInputs = fromList [], _outputs = StrictSeq {fromStrict = fromList [Sized {sizedValue = (Addr Mainnet (KeyHashObj (KeyHash "0a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07")) StakeRefNull,Value 1 (fromList []),NoDatum,SNothing), sizedSize = 35}]}, _collateralReturn = SNothing, _totalCollateral = SNothing, _certs = StrictSeq {fromStrict = fromList []}, _wdrls = Wdrl {unWdrl = fromList []}, _txfee = Coin 1, _vldt = ValidityInterval {invalidBefore = SNothing, invalidHereafter = SNothing}, _update = SNothing, _reqSignerHashes = fromList [], _mint = Value 0 (fromList []), _scriptIntegrityHash = SNothing, _adHash = SNothing, _txnetworkid = SNothing}) [] (TxBodyScriptData ScriptDataInBabbageEra TxDatsRaw (fromList []) RedeemersRaw (fromList [])) Nothing TxScriptValidityNone}))
+Binary: 040300000001000000000000000001000000000000000161000100000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000005586a300818258200000000000000000000000000000000000000000000000000000000000000000000181a200581d610a11b0c7e25dc5d9c63171bdf39d9741b901dc903e12b4e162348e07010102019fff8080f5f6
 Show: MsgFail (WithdrawEraUnsupported (AnyCardanoEra ByronEra))
 Binary: 0303000000010000
 Show: MsgFail (WithdrawEraUnsupported (AnyCardanoEra ShelleyEra))
@@ -15716,84 +15788,64 @@ Show: MsgFail (WithdrawConstraintError ToCardanoError)
 Binary: 0303000000010102
 Show: MsgFail (WithdrawConstraintError MissingMarloweInput)
 Binary: 0303000000010103
-Show: MsgFail (WithdrawConstraintError (PayoutInputNotFound (AssetId {policyId = "", tokenName = ""})))
-Binary: 030300000001010400000000000000000000000000000000
-Show: MsgFail (WithdrawConstraintError (PayoutInputNotFound (AssetId {policyId = "", tokenName = "a"})))
-Binary: 03030000000101040000000000000000000000000000000161
-Show: MsgFail (WithdrawConstraintError (PayoutInputNotFound (AssetId {policyId = "61", tokenName = ""})))
-Binary: 03030000000101040000000000000001610000000000000000
+Show: MsgFail (WithdrawConstraintError (PayoutNotFound (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}})))
+Binary: 030300000001010400000000000000000001
+Show: MsgFail (WithdrawConstraintError (PayoutNotFound (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}})))
+Binary: 03030000000101040000000000000001610001
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 03030000000101050000000000000000000100
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 []))))
+Binary: 030300000001010500000000000000000001010000000000010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 [Constr 1 []]))))
+Binary: 0303000000010105000000000000000000010100000000000100000000000000010000000000010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map []))))
+Binary: 03030000000101050000000000000000000101010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map [(Constr 1 [],Constr 1 [])]))))
+Binary: 0303000000010105000000000000000000010101000000000000000100000000000100000000000000000000000000010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List []))))
+Binary: 03030000000101050000000000000000000101020000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List [Constr 1 []]))))
+Binary: 030300000001010500000000000000000001010200000000000000010000000000010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (I 1))))
+Binary: 03030000000101050000000000000000000101030000000001
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
+Binary: 03030000000101050000000000000000000101040000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
+Binary: 0303000000010105000000000000000000010104000000000000000161
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 0303000000010105000000000000000161000100
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) ""))
+Binary: 0303000000010106000000000000000000010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) "61"))
+Binary: 030300000001010600000000000000000001000000000000000161
+Show: MsgFail (WithdrawConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) ""))
+Binary: 030300000001010600000000000000016100010000000000000000
 Show: MsgFail (WithdrawConstraintError (CalculateMinUtxoFailed ""))
-Binary: 03030000000101050000000000000000
-Show: MsgFail (WithdrawConstraintError (CalculateMinUtxoFailed "a"))
-Binary: 0303000000010105000000000000000161
-Show: MsgFail (WithdrawConstraintError (CoinSelectionFailed ""))
-Binary: 03030000000101060000000000000000
-Show: MsgFail (WithdrawConstraintError (CoinSelectionFailed "a"))
-Binary: 0303000000010106000000000000000161
-Show: MsgFail (WithdrawConstraintError (BalancingError ""))
 Binary: 03030000000101070000000000000000
-Show: MsgFail (WithdrawConstraintError (BalancingError "a"))
+Show: MsgFail (WithdrawConstraintError (CalculateMinUtxoFailed "a"))
 Binary: 0303000000010107000000000000000161
-Show: MsgFail (WithdrawLoadMarloweContextFailed LoadMarloweContextErrorNotFound)
-Binary: 0303000000010200
-Show: MsgFail (WithdrawLoadMarloweContextFailed (LoadMarloweContextErrorVersionMismatch (SomeMarloweVersion MarloweV1)))
-Binary: 030300000001020100000001
-Show: MsgFail (WithdrawLoadMarloweContextFailed LoadMarloweContextToCardanoError)
-Binary: 0303000000010202
-Show: MsgFail (WithdrawLoadMarloweContextFailed (MarloweScriptNotPublished ""))
-Binary: 03030000000102030000000000000000
-Show: MsgFail (WithdrawLoadMarloweContextFailed (MarloweScriptNotPublished "61"))
-Binary: 0303000000010203000000000000000161
-Show: MsgFail (WithdrawLoadMarloweContextFailed (PayoutScriptNotPublished ""))
-Binary: 03030000000102040000000000000000
-Show: MsgFail (WithdrawLoadMarloweContextFailed (PayoutScriptNotPublished "61"))
-Binary: 0303000000010204000000000000000161
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractCreationError TxIxNotFound))
-Binary: 030300000001020500
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractCreationError ByronAddress))
-Binary: 030300000001020501
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractCreationError NonScriptAddress))
-Binary: 030300000001020502
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractCreationError InvalidScriptHash))
-Binary: 030300000001020503
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractCreationError NoCreateDatum))
-Binary: 030300000001020504
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractCreationError InvalidCreateDatum))
-Binary: 030300000001020505
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractCreationError NotCreationTransaction))
-Binary: 030300000001020506
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError TxInNotFound))
-Binary: 030300000001020600
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError NoRedeemer))
-Binary: 030300000001020601
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError InvalidRedeemer))
-Binary: 030300000001020602
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError NoTransactionDatum))
-Binary: 030300000001020603
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError InvalidTransactionDatum))
-Binary: 030300000001020604
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError (NoPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}))))
-Binary: 03030000000102060500000000000000000001
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError (NoPayoutDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}))))
-Binary: 0303000000010206050000000000000001610001
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}))))
-Binary: 03030000000102060600000000000000000001
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError (InvalidPayoutDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}))))
-Binary: 0303000000010206060000000000000001610001
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError InvalidValidityRange))
-Binary: 030300000001020607
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError SlotConversionFailed))
-Binary: 030300000001020608
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError (MultipleContractInputs (fromList []))))
-Binary: 0303000000010206090000000000000000
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError (MultipleContractInputs (fromList [TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}]))))
-Binary: 030300000001020609000000000000000100000000000000000001
-Show: MsgFail (WithdrawLoadMarloweContextFailed (ExtractMarloweTransactionError (MultipleContractInputs (fromList [TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}]))))
-Binary: 03030000000102060900000000000000010000000000000001610001
-Show: MsgFail (UnableToFindPayoutForAGivenRole "")
-Binary: 030300000001030000000000000000
-Show: MsgFail (UnableToFindPayoutForAGivenRole "a")
-Binary: 03030000000103000000000000000161
+Show: MsgFail (WithdrawConstraintError (CoinSelectionFailed ""))
+Binary: 03030000000101080000000000000000
+Show: MsgFail (WithdrawConstraintError (CoinSelectionFailed "a"))
+Binary: 0303000000010108000000000000000161
+Show: MsgFail (WithdrawConstraintError (BalancingError ""))
+Binary: 03030000000101090000000000000000
+Show: MsgFail (WithdrawConstraintError (BalancingError "a"))
+Binary: 0303000000010109000000000000000161
+Show: MsgFail (WithdrawConstraintError MarloweInputInWithdraw)
+Binary: 030300000001010a
+Show: MsgFail (WithdrawConstraintError MarloweOutputInWithdraw)
+Binary: 030300000001010b
+Show: MsgFail (WithdrawConstraintError PayoutOutputInWithdraw)
+Binary: 030300000001010c
+Show: MsgFail (WithdrawConstraintError PayoutInputInCreateOrApply)
+Binary: 030300000001010d
+Show: MsgFail (WithdrawConstraintError (UnknownPayoutScript ""))
+Binary: 030300000001010e0000000000000000
+Show: MsgFail (WithdrawConstraintError (UnknownPayoutScript "61"))
+Binary: 030300000001010e000000000000000161
+Show: MsgFail EmptyPayouts
+Binary: 03030000000102
 Show: MsgSucceed (BlockHeader {slotNo = SlotNo {unSlotNo = 1}, headerHash = "", blockNo = BlockNo {unBlockNo = 1}})
 Binary: 0404000000000000000100000000000000000000000000000001
 Show: MsgSucceed (BlockHeader {slotNo = SlotNo {unSlotNo = 1}, headerHash = "61", blockNo = BlockNo {unBlockNo = 1}})
