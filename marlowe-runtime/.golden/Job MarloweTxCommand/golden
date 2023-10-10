@@ -1770,8 +1770,10 @@ Show: MsgFail (ApplyInputsConstraintError (CoinSelectionFailed ""))
 Binary: 03020000000101080000000000000000
 Show: MsgFail (ApplyInputsConstraintError (CoinSelectionFailed "a"))
 Binary: 0302000000010108000000000000000161
-Show: MsgFail (ApplyInputsConstraintError (HelperScriptNotFound OpenRoleScript))
-Binary: 030200000001010f
+Show: MsgFail (ApplyInputsConstraintError (HelperScriptNotFound ""))
+Binary: 030200000001010f0000000000000000
+Show: MsgFail (ApplyInputsConstraintError (HelperScriptNotFound "a"))
+Binary: 030200000001010f000000000000000161
 Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
 Binary: 03020000000101050000000000000000000101040000000000000000
 Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
@@ -1850,8 +1852,34 @@ Show: MsgFail (ApplyInputsEraUnsupported (AnyCardanoEra MaryEra))
 Binary: 0302000000010003
 Show: MsgFail (ApplyInputsEraUnsupported (AnyCardanoEra ShelleyEra))
 Binary: 0302000000010001
-Show: MsgFail (ApplyInputsLoadHelperContextFailed (HelperScriptNotFoundInRegistry OpenRoleScript))
-Binary: 03020000000104
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (ContractNotExtractedError ByronAddress))
+Binary: 030200000001040301
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (ContractNotExtractedError InvalidCreateDatum))
+Binary: 030200000001040305
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (ContractNotExtractedError InvalidScriptHash))
+Binary: 030200000001040303
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (ContractNotExtractedError NoCreateDatum))
+Binary: 030200000001040304
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (ContractNotExtractedError NonScriptAddress))
+Binary: 030200000001040302
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (ContractNotExtractedError NotCreationTransaction))
+Binary: 030200000001040306
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (ContractNotExtractedError TxIxNotFound))
+Binary: 030200000001040300
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (HelperScriptNotFoundInRegistry OpenRoleScript))
+Binary: 0302000000010400
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (LoadHelpersContextErrorNotFound ""))
+Binary: 03020000000104010000000000000000
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (LoadHelpersContextErrorNotFound "61"))
+Binary: 0302000000010401000000000000000161
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (LoadHelpersContextErrorVersionMismatch (SomeMarloweVersion MarloweV1)))
+Binary: 030200000001040200000001
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (LoadHelpersContextTxOutRefNotFoundError (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}})))
+Binary: 030200000001040500000000000000000001
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed (LoadHelpersContextTxOutRefNotFoundError (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}})))
+Binary: 03020000000104050000000000000001610001
+Show: MsgFail (ApplyInputsLoadHelpersContextFailed RollForwardToGenesisError)
+Binary: 0302000000010404
 Show: MsgFail (ApplyInputsLoadMarloweContextFailed (ExtractCreationError ByronAddress))
 Binary: 030200000001030501
 Show: MsgFail (ApplyInputsLoadMarloweContextFailed (ExtractCreationError InvalidCreateDatum))
@@ -1930,8 +1958,10 @@ Show: MsgFail (CreateConstraintError (CoinSelectionFailed ""))
 Binary: 03010000000101080000000000000000
 Show: MsgFail (CreateConstraintError (CoinSelectionFailed "a"))
 Binary: 0301000000010108000000000000000161
-Show: MsgFail (CreateConstraintError (HelperScriptNotFound OpenRoleScript))
-Binary: 030100000001010f
+Show: MsgFail (CreateConstraintError (HelperScriptNotFound ""))
+Binary: 030100000001010f0000000000000000
+Show: MsgFail (CreateConstraintError (HelperScriptNotFound "a"))
+Binary: 030100000001010f000000000000000161
 Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
 Binary: 03010000000101050000000000000000000101040000000000000000
 Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
@@ -2004,8 +2034,34 @@ Show: MsgFail (CreateEraUnsupported (AnyCardanoEra MaryEra))
 Binary: 0301000000010003
 Show: MsgFail (CreateEraUnsupported (AnyCardanoEra ShelleyEra))
 Binary: 0301000000010001
-Show: MsgFail (CreateLoadHelperContextFailed (HelperScriptNotFoundInRegistry OpenRoleScript))
-Binary: 03010000000103
+Show: MsgFail (CreateLoadHelpersContextFailed (ContractNotExtractedError ByronAddress))
+Binary: 030100000001030301
+Show: MsgFail (CreateLoadHelpersContextFailed (ContractNotExtractedError InvalidCreateDatum))
+Binary: 030100000001030305
+Show: MsgFail (CreateLoadHelpersContextFailed (ContractNotExtractedError InvalidScriptHash))
+Binary: 030100000001030303
+Show: MsgFail (CreateLoadHelpersContextFailed (ContractNotExtractedError NoCreateDatum))
+Binary: 030100000001030304
+Show: MsgFail (CreateLoadHelpersContextFailed (ContractNotExtractedError NonScriptAddress))
+Binary: 030100000001030302
+Show: MsgFail (CreateLoadHelpersContextFailed (ContractNotExtractedError NotCreationTransaction))
+Binary: 030100000001030306
+Show: MsgFail (CreateLoadHelpersContextFailed (ContractNotExtractedError TxIxNotFound))
+Binary: 030100000001030300
+Show: MsgFail (CreateLoadHelpersContextFailed (HelperScriptNotFoundInRegistry OpenRoleScript))
+Binary: 0301000000010300
+Show: MsgFail (CreateLoadHelpersContextFailed (LoadHelpersContextErrorNotFound ""))
+Binary: 03010000000103010000000000000000
+Show: MsgFail (CreateLoadHelpersContextFailed (LoadHelpersContextErrorNotFound "61"))
+Binary: 0301000000010301000000000000000161
+Show: MsgFail (CreateLoadHelpersContextFailed (LoadHelpersContextErrorVersionMismatch (SomeMarloweVersion MarloweV1)))
+Binary: 030100000001030200000001
+Show: MsgFail (CreateLoadHelpersContextFailed (LoadHelpersContextTxOutRefNotFoundError (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}})))
+Binary: 030100000001030500000000000000000001
+Show: MsgFail (CreateLoadHelpersContextFailed (LoadHelpersContextTxOutRefNotFoundError (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}})))
+Binary: 03010000000103050000000000000001610001
+Show: MsgFail (CreateLoadHelpersContextFailed RollForwardToGenesisError)
+Binary: 0301000000010304
 Show: MsgFail (CreateLoadMarloweContextFailed (ExtractCreationError ByronAddress))
 Binary: 030100000001020501
 Show: MsgFail (CreateLoadMarloweContextFailed (ExtractCreationError InvalidCreateDatum))
@@ -2094,8 +2150,10 @@ Show: MsgFail (WithdrawConstraintError (CoinSelectionFailed ""))
 Binary: 03030000000101080000000000000000
 Show: MsgFail (WithdrawConstraintError (CoinSelectionFailed "a"))
 Binary: 0303000000010108000000000000000161
-Show: MsgFail (WithdrawConstraintError (HelperScriptNotFound OpenRoleScript))
-Binary: 030300000001010f
+Show: MsgFail (WithdrawConstraintError (HelperScriptNotFound ""))
+Binary: 030300000001010f0000000000000000
+Show: MsgFail (WithdrawConstraintError (HelperScriptNotFound "a"))
+Binary: 030300000001010f000000000000000161
 Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
 Binary: 03030000000101050000000000000000000101040000000000000000
 Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
@@ -2168,8 +2226,34 @@ Show: MsgFail (WithdrawEraUnsupported (AnyCardanoEra MaryEra))
 Binary: 0303000000010003
 Show: MsgFail (WithdrawEraUnsupported (AnyCardanoEra ShelleyEra))
 Binary: 0303000000010001
-Show: MsgFail (WithdrawLoadHelperContextFailed (HelperScriptNotFoundInRegistry OpenRoleScript))
-Binary: 03030000000103
+Show: MsgFail (WithdrawLoadHelpersContextFailed (ContractNotExtractedError ByronAddress))
+Binary: 030300000001030301
+Show: MsgFail (WithdrawLoadHelpersContextFailed (ContractNotExtractedError InvalidCreateDatum))
+Binary: 030300000001030305
+Show: MsgFail (WithdrawLoadHelpersContextFailed (ContractNotExtractedError InvalidScriptHash))
+Binary: 030300000001030303
+Show: MsgFail (WithdrawLoadHelpersContextFailed (ContractNotExtractedError NoCreateDatum))
+Binary: 030300000001030304
+Show: MsgFail (WithdrawLoadHelpersContextFailed (ContractNotExtractedError NonScriptAddress))
+Binary: 030300000001030302
+Show: MsgFail (WithdrawLoadHelpersContextFailed (ContractNotExtractedError NotCreationTransaction))
+Binary: 030300000001030306
+Show: MsgFail (WithdrawLoadHelpersContextFailed (ContractNotExtractedError TxIxNotFound))
+Binary: 030300000001030300
+Show: MsgFail (WithdrawLoadHelpersContextFailed (HelperScriptNotFoundInRegistry OpenRoleScript))
+Binary: 0303000000010300
+Show: MsgFail (WithdrawLoadHelpersContextFailed (LoadHelpersContextErrorNotFound ""))
+Binary: 03030000000103010000000000000000
+Show: MsgFail (WithdrawLoadHelpersContextFailed (LoadHelpersContextErrorNotFound "61"))
+Binary: 0303000000010301000000000000000161
+Show: MsgFail (WithdrawLoadHelpersContextFailed (LoadHelpersContextErrorVersionMismatch (SomeMarloweVersion MarloweV1)))
+Binary: 030300000001030200000001
+Show: MsgFail (WithdrawLoadHelpersContextFailed (LoadHelpersContextTxOutRefNotFoundError (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}})))
+Binary: 030300000001030500000000000000000001
+Show: MsgFail (WithdrawLoadHelpersContextFailed (LoadHelpersContextTxOutRefNotFoundError (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}})))
+Binary: 03030000000103050000000000000001610001
+Show: MsgFail (WithdrawLoadHelpersContextFailed RollForwardToGenesisError)
+Binary: 0303000000010304
 Show: MsgFail CreateContractNotFound
 Binary: 03010000000107
 Show: MsgFail CreateToCardanoError
