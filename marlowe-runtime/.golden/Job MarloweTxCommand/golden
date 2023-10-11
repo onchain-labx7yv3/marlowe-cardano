@@ -1759,21 +1759,43 @@ Binary: 010300000001000000000000000000000000000000000000000000000000000000000000
 Show: MsgExec (Withdraw MarloweV1 (WalletAddresses {changeAddress = "61", extraAddresses = fromList [], collateralUtxos = fromList []}) (fromList []))
 Binary: 010300000001000000000000000161000000000000000000000000000000000000000000000000
 Show: MsgFail (ApplyInputsConstraintError (BalancingError ""))
-Binary: 03020000000101090000000000000000
+Binary: 030200000001010a0000000000000000
 Show: MsgFail (ApplyInputsConstraintError (BalancingError "a"))
-Binary: 0302000000010109000000000000000161
+Binary: 030200000001010a000000000000000161
 Show: MsgFail (ApplyInputsConstraintError (CalculateMinUtxoFailed ""))
-Binary: 03020000000101070000000000000000
-Show: MsgFail (ApplyInputsConstraintError (CalculateMinUtxoFailed "a"))
-Binary: 0302000000010107000000000000000161
-Show: MsgFail (ApplyInputsConstraintError (CoinSelectionFailed ""))
 Binary: 03020000000101080000000000000000
-Show: MsgFail (ApplyInputsConstraintError (CoinSelectionFailed "a"))
+Show: MsgFail (ApplyInputsConstraintError (CalculateMinUtxoFailed "a"))
 Binary: 0302000000010108000000000000000161
+Show: MsgFail (ApplyInputsConstraintError (CoinSelectionFailed ""))
+Binary: 03020000000101090000000000000000
+Show: MsgFail (ApplyInputsConstraintError (CoinSelectionFailed "a"))
+Binary: 0302000000010109000000000000000161
 Show: MsgFail (ApplyInputsConstraintError (HelperScriptNotFound ""))
-Binary: 030200000001010f0000000000000000
+Binary: 03020000000101100000000000000000
 Show: MsgFail (ApplyInputsConstraintError (HelperScriptNotFound "a"))
-Binary: 030200000001010f000000000000000161
+Binary: 0302000000010110000000000000000161
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
+Binary: 03020000000101060000000000000000000101040000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
+Binary: 0302000000010106000000000000000000010104000000000000000161
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 [Constr 1 []]))))
+Binary: 0302000000010106000000000000000000010100000000000100000000000000010000000000010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 []))))
+Binary: 030200000001010600000000000000000001010000000000010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (I 1))))
+Binary: 03020000000101060000000000000000000101030000000001
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List [Constr 1 []]))))
+Binary: 030200000001010600000000000000000001010200000000000000010000000000010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List []))))
+Binary: 03020000000101060000000000000000000101020000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map [(Constr 1 [],Constr 1 [])]))))
+Binary: 0302000000010106000000000000000000010101000000000000000100000000000100000000000000000000000000010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map []))))
+Binary: 03020000000101060000000000000000000101010000000000000000
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 03020000000101060000000000000000000100
+Show: MsgFail (ApplyInputsConstraintError (InvalidHelperDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 0302000000010106000000000000000161000100
 Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
 Binary: 03020000000101050000000000000000000101040000000000000000
 Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
@@ -1797,11 +1819,11 @@ Binary: 03020000000101050000000000000000000100
 Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) Nothing))
 Binary: 0302000000010105000000000000000161000100
 Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) ""))
-Binary: 0302000000010106000000000000000000010000000000000000
+Binary: 0302000000010107000000000000000000010000000000000000
 Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) "61"))
-Binary: 030200000001010600000000000000000001000000000000000161
+Binary: 030200000001010700000000000000000001000000000000000161
 Show: MsgFail (ApplyInputsConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) ""))
-Binary: 030200000001010600000000000000016100010000000000000000
+Binary: 030200000001010700000000000000016100010000000000000000
 Show: MsgFail (ApplyInputsConstraintError (MintingUtxoNotFound (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}})))
 Binary: 030200000001010000000000000000000001
 Show: MsgFail (ApplyInputsConstraintError (MintingUtxoNotFound (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}})))
@@ -1817,19 +1839,19 @@ Binary: 03020000000101010000000000000000000000000000000161
 Show: MsgFail (ApplyInputsConstraintError (RoleTokenNotFound (AssetId {policyId = "61", tokenName = ""})))
 Binary: 03020000000101010000000000000001610000000000000000
 Show: MsgFail (ApplyInputsConstraintError (UnknownPayoutScript ""))
-Binary: 030200000001010e0000000000000000
+Binary: 030200000001010f0000000000000000
 Show: MsgFail (ApplyInputsConstraintError (UnknownPayoutScript "61"))
-Binary: 030200000001010e000000000000000161
+Binary: 030200000001010f000000000000000161
 Show: MsgFail (ApplyInputsConstraintError MarloweInputInWithdraw)
-Binary: 030200000001010a
-Show: MsgFail (ApplyInputsConstraintError MarloweOutputInWithdraw)
 Binary: 030200000001010b
+Show: MsgFail (ApplyInputsConstraintError MarloweOutputInWithdraw)
+Binary: 030200000001010c
 Show: MsgFail (ApplyInputsConstraintError MissingMarloweInput)
 Binary: 0302000000010103
 Show: MsgFail (ApplyInputsConstraintError PayoutInputInCreateOrApply)
-Binary: 030200000001010d
+Binary: 030200000001010e
 Show: MsgFail (ApplyInputsConstraintError PayoutOutputInWithdraw)
-Binary: 030200000001010c
+Binary: 030200000001010d
 Show: MsgFail (ApplyInputsConstraintError ToCardanoError)
 Binary: 0302000000010102
 Show: MsgFail (ApplyInputsConstraintsBuildupFailed (MarloweComputeTransactionFailed ""))
@@ -1947,21 +1969,43 @@ Binary: 0301000000010402000000000000000161
 Show: MsgFail (CreateBuildupFailed MintingUtxoSelectionFailed)
 Binary: 0301000000010400
 Show: MsgFail (CreateConstraintError (BalancingError ""))
-Binary: 03010000000101090000000000000000
+Binary: 030100000001010a0000000000000000
 Show: MsgFail (CreateConstraintError (BalancingError "a"))
-Binary: 0301000000010109000000000000000161
+Binary: 030100000001010a000000000000000161
 Show: MsgFail (CreateConstraintError (CalculateMinUtxoFailed ""))
-Binary: 03010000000101070000000000000000
-Show: MsgFail (CreateConstraintError (CalculateMinUtxoFailed "a"))
-Binary: 0301000000010107000000000000000161
-Show: MsgFail (CreateConstraintError (CoinSelectionFailed ""))
 Binary: 03010000000101080000000000000000
-Show: MsgFail (CreateConstraintError (CoinSelectionFailed "a"))
+Show: MsgFail (CreateConstraintError (CalculateMinUtxoFailed "a"))
 Binary: 0301000000010108000000000000000161
+Show: MsgFail (CreateConstraintError (CoinSelectionFailed ""))
+Binary: 03010000000101090000000000000000
+Show: MsgFail (CreateConstraintError (CoinSelectionFailed "a"))
+Binary: 0301000000010109000000000000000161
 Show: MsgFail (CreateConstraintError (HelperScriptNotFound ""))
-Binary: 030100000001010f0000000000000000
+Binary: 03010000000101100000000000000000
 Show: MsgFail (CreateConstraintError (HelperScriptNotFound "a"))
-Binary: 030100000001010f000000000000000161
+Binary: 0301000000010110000000000000000161
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
+Binary: 03010000000101060000000000000000000101040000000000000000
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
+Binary: 0301000000010106000000000000000000010104000000000000000161
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 [Constr 1 []]))))
+Binary: 0301000000010106000000000000000000010100000000000100000000000000010000000000010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 []))))
+Binary: 030100000001010600000000000000000001010000000000010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (I 1))))
+Binary: 03010000000101060000000000000000000101030000000001
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List [Constr 1 []]))))
+Binary: 030100000001010600000000000000000001010200000000000000010000000000010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List []))))
+Binary: 03010000000101060000000000000000000101020000000000000000
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map [(Constr 1 [],Constr 1 [])]))))
+Binary: 0301000000010106000000000000000000010101000000000000000100000000000100000000000000000000000000010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map []))))
+Binary: 03010000000101060000000000000000000101010000000000000000
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 03010000000101060000000000000000000100
+Show: MsgFail (CreateConstraintError (InvalidHelperDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 0301000000010106000000000000000161000100
 Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
 Binary: 03010000000101050000000000000000000101040000000000000000
 Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
@@ -1985,11 +2029,11 @@ Binary: 03010000000101050000000000000000000100
 Show: MsgFail (CreateConstraintError (InvalidPayoutDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) Nothing))
 Binary: 0301000000010105000000000000000161000100
 Show: MsgFail (CreateConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) ""))
-Binary: 0301000000010106000000000000000000010000000000000000
+Binary: 0301000000010107000000000000000000010000000000000000
 Show: MsgFail (CreateConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) "61"))
-Binary: 030100000001010600000000000000000001000000000000000161
+Binary: 030100000001010700000000000000000001000000000000000161
 Show: MsgFail (CreateConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) ""))
-Binary: 030100000001010600000000000000016100010000000000000000
+Binary: 030100000001010700000000000000016100010000000000000000
 Show: MsgFail (CreateConstraintError (MintingUtxoNotFound (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}})))
 Binary: 030100000001010000000000000000000001
 Show: MsgFail (CreateConstraintError (MintingUtxoNotFound (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}})))
@@ -2005,19 +2049,19 @@ Binary: 03010000000101010000000000000000000000000000000161
 Show: MsgFail (CreateConstraintError (RoleTokenNotFound (AssetId {policyId = "61", tokenName = ""})))
 Binary: 03010000000101010000000000000001610000000000000000
 Show: MsgFail (CreateConstraintError (UnknownPayoutScript ""))
-Binary: 030100000001010e0000000000000000
+Binary: 030100000001010f0000000000000000
 Show: MsgFail (CreateConstraintError (UnknownPayoutScript "61"))
-Binary: 030100000001010e000000000000000161
+Binary: 030100000001010f000000000000000161
 Show: MsgFail (CreateConstraintError MarloweInputInWithdraw)
-Binary: 030100000001010a
-Show: MsgFail (CreateConstraintError MarloweOutputInWithdraw)
 Binary: 030100000001010b
+Show: MsgFail (CreateConstraintError MarloweOutputInWithdraw)
+Binary: 030100000001010c
 Show: MsgFail (CreateConstraintError MissingMarloweInput)
 Binary: 0301000000010103
 Show: MsgFail (CreateConstraintError PayoutInputInCreateOrApply)
-Binary: 030100000001010d
+Binary: 030100000001010e
 Show: MsgFail (CreateConstraintError PayoutOutputInWithdraw)
-Binary: 030100000001010c
+Binary: 030100000001010d
 Show: MsgFail (CreateConstraintError ToCardanoError)
 Binary: 0301000000010102
 Show: MsgFail (CreateEraUnsupported (AnyCardanoEra AllegraEra))
@@ -2139,21 +2183,43 @@ Binary: 030401000000000000000161
 Show: MsgFail (ValidityLowerBoundTooHigh (SlotNo {unSlotNo = 1}) (SlotNo {unSlotNo = 1}))
 Binary: 0302000000010800000000000000010000000000000001
 Show: MsgFail (WithdrawConstraintError (BalancingError ""))
-Binary: 03030000000101090000000000000000
+Binary: 030300000001010a0000000000000000
 Show: MsgFail (WithdrawConstraintError (BalancingError "a"))
-Binary: 0303000000010109000000000000000161
+Binary: 030300000001010a000000000000000161
 Show: MsgFail (WithdrawConstraintError (CalculateMinUtxoFailed ""))
-Binary: 03030000000101070000000000000000
-Show: MsgFail (WithdrawConstraintError (CalculateMinUtxoFailed "a"))
-Binary: 0303000000010107000000000000000161
-Show: MsgFail (WithdrawConstraintError (CoinSelectionFailed ""))
 Binary: 03030000000101080000000000000000
-Show: MsgFail (WithdrawConstraintError (CoinSelectionFailed "a"))
+Show: MsgFail (WithdrawConstraintError (CalculateMinUtxoFailed "a"))
 Binary: 0303000000010108000000000000000161
+Show: MsgFail (WithdrawConstraintError (CoinSelectionFailed ""))
+Binary: 03030000000101090000000000000000
+Show: MsgFail (WithdrawConstraintError (CoinSelectionFailed "a"))
+Binary: 0303000000010109000000000000000161
 Show: MsgFail (WithdrawConstraintError (HelperScriptNotFound ""))
-Binary: 030300000001010f0000000000000000
+Binary: 03030000000101100000000000000000
 Show: MsgFail (WithdrawConstraintError (HelperScriptNotFound "a"))
-Binary: 030300000001010f000000000000000161
+Binary: 0303000000010110000000000000000161
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
+Binary: 03030000000101060000000000000000000101040000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
+Binary: 0303000000010106000000000000000000010104000000000000000161
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 [Constr 1 []]))))
+Binary: 0303000000010106000000000000000000010100000000000100000000000000010000000000010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Constr 1 []))))
+Binary: 030300000001010600000000000000000001010000000000010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (I 1))))
+Binary: 03030000000101060000000000000000000101030000000001
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List [Constr 1 []]))))
+Binary: 030300000001010600000000000000000001010200000000000000010000000000010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (List []))))
+Binary: 03030000000101060000000000000000000101020000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map [(Constr 1 [],Constr 1 [])]))))
+Binary: 0303000000010106000000000000000000010101000000000000000100000000000100000000000000000000000000010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (Map []))))
+Binary: 03030000000101060000000000000000000101010000000000000000
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 03030000000101060000000000000000000100
+Show: MsgFail (WithdrawConstraintError (InvalidHelperDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) Nothing))
+Binary: 0303000000010106000000000000000161000100
 Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B ""))))
 Binary: 03030000000101050000000000000000000101040000000000000000
 Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) (Just (B "a"))))
@@ -2177,11 +2243,11 @@ Binary: 03030000000101050000000000000000000100
 Show: MsgFail (WithdrawConstraintError (InvalidPayoutDatum (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) Nothing))
 Binary: 0303000000010105000000000000000161000100
 Show: MsgFail (WithdrawConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) ""))
-Binary: 0303000000010106000000000000000000010000000000000000
+Binary: 0303000000010107000000000000000000010000000000000000
 Show: MsgFail (WithdrawConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}}) "61"))
-Binary: 030300000001010600000000000000000001000000000000000161
+Binary: 030300000001010700000000000000000001000000000000000161
 Show: MsgFail (WithdrawConstraintError (InvalidPayoutScriptAddress (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}}) ""))
-Binary: 030300000001010600000000000000016100010000000000000000
+Binary: 030300000001010700000000000000016100010000000000000000
 Show: MsgFail (WithdrawConstraintError (MintingUtxoNotFound (TxOutRef {txId = "", txIx = TxIx {unTxIx = 1}})))
 Binary: 030300000001010000000000000000000001
 Show: MsgFail (WithdrawConstraintError (MintingUtxoNotFound (TxOutRef {txId = "61", txIx = TxIx {unTxIx = 1}})))
@@ -2197,19 +2263,19 @@ Binary: 03030000000101010000000000000000000000000000000161
 Show: MsgFail (WithdrawConstraintError (RoleTokenNotFound (AssetId {policyId = "61", tokenName = ""})))
 Binary: 03030000000101010000000000000001610000000000000000
 Show: MsgFail (WithdrawConstraintError (UnknownPayoutScript ""))
-Binary: 030300000001010e0000000000000000
+Binary: 030300000001010f0000000000000000
 Show: MsgFail (WithdrawConstraintError (UnknownPayoutScript "61"))
-Binary: 030300000001010e000000000000000161
+Binary: 030300000001010f000000000000000161
 Show: MsgFail (WithdrawConstraintError MarloweInputInWithdraw)
-Binary: 030300000001010a
-Show: MsgFail (WithdrawConstraintError MarloweOutputInWithdraw)
 Binary: 030300000001010b
+Show: MsgFail (WithdrawConstraintError MarloweOutputInWithdraw)
+Binary: 030300000001010c
 Show: MsgFail (WithdrawConstraintError MissingMarloweInput)
 Binary: 0303000000010103
 Show: MsgFail (WithdrawConstraintError PayoutInputInCreateOrApply)
-Binary: 030300000001010d
+Binary: 030300000001010e
 Show: MsgFail (WithdrawConstraintError PayoutOutputInWithdraw)
-Binary: 030300000001010c
+Binary: 030300000001010d
 Show: MsgFail (WithdrawConstraintError ToCardanoError)
 Binary: 0303000000010102
 Show: MsgFail (WithdrawEraUnsupported (AnyCardanoEra AllegraEra))
